@@ -1,0 +1,84 @@
+{
+ "quick": {
+  "system": "OH",
+  "basis": "x2c-SVPall",
+  "method": "UHF-X2C full hyperfine (Feng Eq.7-10)",
+  "Q_zz_pc": 5.259212266172244e-05,
+  "PSO_contraction_pc": 0.0,
+  "D_plus_Dt_vs_analytic_rinv_d2_maxdiff": 2.9103830456733704e-11,
+  "nonrel_raw_zz": 5.599933717454276e-05,
+  "nonrel_formula_zz": 5.599933717454285e-05,
+  "nonrel_identity_diff": -8.809142651444724e-20,
+  "Q_fc_delta": 0.46450529341588187,
+  "Q_sd_Tzz": -1.7882224371561635,
+  "seconds": 1.03
+ },
+ "ghf_x2c": {
+  "energy": -75.37649439825088,
+  "expect_pso_z": 2.2945242836332482e-05,
+  "expect_spin_z": 5.276655218815112e-05,
+  "expect_full_z": 7.571179502446958e-05,
+  "efg_vzz_total": 0.5434158419291241,
+  "kramers": {
+   "full": {
+    "A_zz": 2.292910362330236e-08,
+    "transverse_trace": 4.056594631606844e-08,
+    "transverse_eigs": [
+     7.004766644790551e-09,
+     3.356117967127789e-08
+    ]
+   },
+   "pso": {
+    "A_zz": 2.1059366752726834e-09,
+    "transverse_trace": 1.1973800220700882e-12,
+    "transverse_eigs": [
+     2.955070103722402e-15,
+     1.194424951966366e-12
+    ]
+   },
+   "spin": {
+    "A_zz": 1.1137236119288333e-08,
+    "transverse_trace": 4.073016528787302e-08,
+    "transverse_eigs": [
+     7.188900054797518e-09,
+     3.35412652330755e-08
+    ]
+   }
+  },
+  "kramers_overlap_det_abs": 1.14847147129343e-25
+ },
+ "dhf_4c": {
+  "energy": -75.37903146642735,
+  "expect_pso_z": 1.6173841189647648e-05,
+  "expect_spin_z": 5.6040637642178884e-05,
+  "expect_full_z": 7.221447883182611e-05,
+  "kramers": {
+   "full": {
+    "A_zz": 2.0859723811810995e-08,
+    "transverse_trace": 4.3090146587458216e-08,
+    "transverse_eigs": [
+     7.807607360379698e-09,
+     3.5282539227078516e-08
+    ]
+   },
+   "pso": {
+    "A_zz": 1.0463725553117715e-09,
+    "transverse_trace": 4.963823120964882e-13,
+    "transverse_eigs": [
+     6.08802528402787e-16,
+     4.957735095680854e-13
+    ]
+   },
+   "spin": {
+    "A_zz": 1.2562212269365432e-08,
+    "transverse_trace": 4.320580523026964e-08,
+    "transverse_eigs": [
+     7.932534719949798e-09,
+     3.527327051031984e-08
+    ]
+   }
+  },
+  "kramers_overlap_det_abs": 4.8780624627204795e-28
+ },
+ "seconds": 5.11
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relx2c-prop"
+version = "0.16.0"
+description = "Relativistic X2C picture-change property operators, nuclear gradients, and response methods"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{name = "Jianqi Chen"}, {name = "Guanghui Song"}, {name = "Wen Zeng"}, {name = "Juan Li"}]
+keywords = ["relativistic quantum chemistry", "X2C", "picture change", "EFG", "hyperfine", "PySCF"]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pyscf>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/jqChen1566/relx2c-prop"
+Repository = "https://github.com/jqChen1566/relx2c-prop"
+
+[project.optional-dependencies]
+jax = ["jax>=0.4"]
+test = ["pytest>=7"]
+dev = ["pytest>=7", "build>=1.0"]
+
+[project.scripts]
+relx2c-benchmark = "relx2c_prop.benchmark:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+relx2c_prop = ["_native/win_amd64/*.dll", "_native/src/*", "_native/LIBCINT_LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

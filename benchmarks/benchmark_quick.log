@@ -1,0 +1,14 @@
+{
+ "system": "OH",
+ "basis": "x2c-SVPall",
+ "method": "UHF-X2C full hyperfine (Feng Eq.7-10)",
+ "Q_zz_pc": 5.2592122661729136e-05,
+ "PSO_contraction_pc": 0.0,
+ "D_plus_Dt_vs_analytic_rinv_d2_maxdiff": 2.9103830456733704e-11,
+ "nonrel_raw_zz": 5.59993371745496e-05,
+ "nonrel_formula_zz": 5.599933717454972e-05,
+ "nonrel_identity_diff": -1.1519648082658485e-19,
+ "Q_fc_delta": 0.4645052934159134,
+ "Q_sd_Tzz": -1.7882224371561697,
+ "seconds": 1.04
+}

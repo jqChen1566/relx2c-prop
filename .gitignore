@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+src/*.egg-info/
+benchmarks/raw/
+benchmarks/benchmark_summary.json
+build.log
+tests/pytest.log
+*.egg-info/

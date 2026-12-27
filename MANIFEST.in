@@ -1,0 +1,7 @@
+include README.md LICENSE
+recursive-include examples *.py
+recursive-include benchmarks *.md *.json *.log
+exclude benchmarks/benchmark_summary.json
+prune benchmarks/raw
+recursive-include tools *.py
+recursive-include libcint5 *
